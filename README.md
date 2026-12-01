@@ -1,2 +1,2 @@
 # EV-Pwner
-A Destruction Tool For Niggas who wanna Easy money on some Elon musk Cars 
+Try this Tool Tell me how it is Blackjack Ass Nigga
