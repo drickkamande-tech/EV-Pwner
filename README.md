@@ -24,7 +24,7 @@ EV-PWNER is a Python-based educational project designed to demonstrate security 
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/EV-PWNER.git
+git clone https://github.com/drickkamande-tech/EV-PWNER.git
 
 cd EV-PWNER
 
